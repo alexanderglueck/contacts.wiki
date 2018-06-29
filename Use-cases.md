@@ -35,6 +35,13 @@ As a team owner I want to..
 
 -------------
 
+## Profiles
+
+Every membership in a team is its own user. This allows you to join multiple teams with multiple email address and password combinations. This allows the team owner to change the members name without affecting other teams. 
+A team owner can also deactivate and reactivate a member as needed. 
+
+-------------
+
 welcome->create a team->enter user info->accept email verification->get shown "team creation" page->enter team details->get shown "we'll let you know once you're ready" page->refresh or wait for success email
 
 
