@@ -1,0 +1,25 @@
+As a guest..
+ - ... I want to sign up to create a team
+ - ... I want to sign into an existing team
+ - ... I want to accept an invitation 
+
+As a guest signing up to create a team I want to be able to..
+ - 
+
+As a guest accepting an invitation I want to be able to..
+ - ... create an account
+ - ... sign into an existing account
+
+-------------
+
+welcome->create a team->enter user info->accept email verification->get shown "team creation" page->enter team details->get shown "we'll let you know once you're ready" page->refresh or wait for success email
+
+
+slack: create team->enter email->get sent email (going back to create workplace remembers that i was on step verification)-> you enter the code, ajax happens->you are asked for your full name and your optional display name
+->enter why you are using slack->enter your team name->enter your url (prefilled)->create team (ajax), once done you are readirected to send invitations->and signed in
+
+
+invite process: email is received->noch kein konto mit der mail gefunden, werde nach user infos gefragt->privacy accepten->invite step->done
+
+
+invite process 2: 
