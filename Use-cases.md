@@ -4,7 +4,7 @@ As a guest..
  - ... I want to accept an invitation 
 
 As a guest signing up to create a team I want to be able to..
- - 
+ - ... create a team
 
 As a guest accepting an invitation I want to be able to..
  - ... create an account
